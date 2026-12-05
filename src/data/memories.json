@@ -1,5 +1,125 @@
 [
   {
+    "id": "Illusory_Alliance_Battle___Shibuya_Incident",
+    "title": "Illusory Alliance Battle - Shibuya Incident",
+    "rarity": "SSR",
+    "release_date": "2026-12-05",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "IABSIArt.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
+    "id": "Cooling_Down_While_Gazing_Up_at_the_Sky",
+    "title": "Cooling Down While Gazing Up at the Sky",
+    "rarity": "SSR",
+    "release_date": "2026-12-05",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "CoolingDownGazingSkyArt.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
+    "id": "Intertwining_Illusions",
+    "title": "Intertwining Illusions",
+    "rarity": "SSR",
+    "release_date": "2026-12-05",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "IntertwiningIllusionsArt.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
+    "id": "Hungry_Trio",
+    "title": "Hungry Trio",
+    "rarity": "SSR",
+    "release_date": "2026-12-05",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "HungryTrioArt.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
+    "id": "Twilight_Sprint",
+    "title": "Twilight Sprint",
+    "rarity": "SSR",
+    "release_date": "2026-12-05",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "TwilightSprintArt.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
+    "id": "Those_Who_Swim_Through_the_Vortex_of_Chaos",
+    "title": "Those Who Swim Through the Vortex of Chaos",
+    "rarity": "SSR",
+    "release_date": "2026-12-05",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "JJKExecutionStoryArt.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
     "id": "Friendship_That_Shines_in_the_Darkness",
     "title": "Friendship That Shines in the Darkness",
     "rarity": "SSR",
