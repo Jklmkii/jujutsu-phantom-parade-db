@@ -1,5 +1,25 @@
 [
   {
+    "id": "Family_Gathering",
+    "title": "Family Gathering",
+    "rarity": "SSR",
+    "release_date": "2026-12-09",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "default_memory.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
     "id": "Illusory_Alliance_Battle___Shibuya_Incident",
     "title": "Illusory Alliance Battle - Shibuya Incident",
     "rarity": "SSR",
