@@ -1,5 +1,61 @@
 [
   {
+    "id": "_protector_of_smiles__yuta_okkotsu",
+    "title": "(Protector of Smiles) Yuta Okkotsu",
+    "name": "Yuta Okkotsu",
+    "epithet": "'Protector of Smiles'",
+    "card_name": "Yuta Okkotsu",
+    "rarity": "SSR",
+    "element": "Green",
+    "role": "Attacker",
+    "focus": "Taijutsu",
+    "affiliation": "Jujutsu High",
+    "release_date": "2026-12-28",
+    "limited": false,
+    "stats": {
+      "hp": "25000",
+      "attack": "6000",
+      "jujutsu": "10000",
+      "initial_energy": "30",
+      "max_energy": "100",
+      "special_gauge": "1500"
+    },
+    "image": "GreenYutaSSRArt1.gif",
+    "normal_attack": {
+      "name": "Normal Attack",
+      "description": "",
+      "description_10": ""
+    },
+    "skills": [
+      {
+        "slot": 1,
+        "name": "Skill 1",
+        "cost": "20",
+        "description": "",
+        "description_10": ""
+      },
+      {
+        "slot": 2,
+        "name": "Skill 2",
+        "cost": "25",
+        "description": "",
+        "description_10": ""
+      },
+      {
+        "slot": 3,
+        "name": "Skill 3",
+        "cost": "30",
+        "description": "",
+        "description_10": ""
+      }
+    ],
+    "ultimate": {
+      "name": "Ultimate Skill",
+      "description": "",
+      "description_10": ""
+    }
+  },
+  {
     "id": "_the_worst_curse_user__suguru_geto",
     "title": "(The Worst Curse User) Suguru Geto",
     "name": "Suguru Geto",

@@ -1,5 +1,45 @@
 [
   {
+    "id": "Theme_Park_Infiltration_Operation",
+    "title": "Theme Park Infiltration Operation",
+    "rarity": "SSR",
+    "release_date": "2026-12-28",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "default_memory.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
+    "id": "Letting_Loose_After_School_",
+    "title": "Letting Loose After School!",
+    "rarity": "SSR",
+    "release_date": "2026-12-28",
+    "stats": {
+      "hp": "30%",
+      "taijutsu": "20%",
+      "jujutsu": "20%"
+    },
+    "active_cooldown": "5",
+    "passive_cooldown": "/",
+    "image": "default_memory.gif",
+    "active_skill": {
+      "description": ""
+    },
+    "passive_skill": {
+      "description": ""
+    }
+  },
+  {
     "id": "Family_Gathering",
     "title": "Family Gathering",
     "rarity": "SSR",
